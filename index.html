@@ -1,0 +1,714 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>سيل البيانات التجارية</title>
+<meta name="claude:search" content="A bilingual Arabic and English company website for a Saudi fire protection, low current and smart building contractor. Full-screen illustrated hero slider, expanding solution panels, project slider, animated counters and a contact form. Minimal white layout with deep navy type and sky blue accents, in the style of a premium studio site.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300;400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--ink:#0E2147;--txt:#5d6575;--soft:#8a93a3;--sky:#1A9AD7;--blue:#0F6FA8;--fire:#E2382F;--bg:#fff;--off:#F5F7FA;--line:#e6e9ef;--ease:cubic-bezier(.2,.7,.1,1)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--txt);font:300 17px/1.85 "IBM Plex Sans Arabic","Alexandria",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+html[lang=en] body{font-family:"Alexandria","IBM Plex Sans Arabic",system-ui,sans-serif;font-size:16px;line-height:1.75}
+html[lang=ar] .e,html[lang=en] .a{display:none!important}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{font-family:"Alexandria","IBM Plex Sans Arabic",sans-serif;color:var(--ink);margin:0;font-weight:500;line-height:1.2}
+p{margin:0}
+.w{max-width:1240px;margin-inline:auto;padding-inline:max(5vw,18px)}
+.sec{padding-block:clamp(72px,10vw,140px)}
+.head{text-align:center;margin-bottom:clamp(40px,6vw,72px)}
+.head h2{font-size:clamp(28px,3.4vw,42px);font-weight:600}
+html[lang=en] .head h2{letter-spacing:.18em;text-transform:uppercase;font-size:clamp(22px,3vw,34px)}
+.head p{max-width:60ch;margin:16px auto 0}
+.line{display:block;width:56px;height:2px;background:var(--sky);margin:22px auto 0;transform-origin:center}
+.pill{display:inline-flex;align-items:center;gap:12px;min-height:52px;padding:0 30px;border-radius:999px;background:var(--sky);color:#fff;font:500 15px "Alexandria",sans-serif;border:0;cursor:pointer;box-shadow:0 12px 30px -10px rgba(26,154,215,.7);transition:transform .35s var(--ease),box-shadow .35s,background .3s}
+html[lang=en] .pill{text-transform:uppercase;letter-spacing:.14em;font-size:13.5px}
+.pill:hover{transform:translateY(-2px);background:#1689c2;box-shadow:0 18px 36px -12px rgba(26,154,215,.8)}
+html[dir=ltr] .flip{transform:scaleX(-1)}
+:focus-visible{outline:3px solid var(--sky);outline-offset:3px}
+
+/* nav */
+.top{position:fixed;inset-inline:0;top:0;z-index:50;padding:18px max(4vw,16px);display:flex;align-items:center;gap:20px;transition:background .45s,padding .45s,box-shadow .45s}
+.top.s{background:rgba(255,255,255,.94);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding-block:10px;box-shadow:0 1px 0 var(--line)}
+.logo{display:flex;align-items:center;gap:12px;flex:none}
+.logo .mk{width:58px;height:58px;border-radius:14px;background:rgba(14,33,71,.55);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);display:grid;place-items:center;transition:all .45s var(--ease)}
+.logo .mk img{width:38px}
+.logo b{font:600 16px/1.2 "Alexandria",sans-serif;color:#fff;transition:color .45s;display:block}
+.logo small{display:block;font:400 10.5px "Alexandria",sans-serif;letter-spacing:.2em;color:rgba(255,255,255,.7);direction:ltr;text-align:start}
+.top.s .mk{width:44px;height:44px;background:var(--ink);border-radius:11px}.top.s .mk img{width:30px}
+.top.s .logo b{color:var(--ink)}.top.s .logo small{color:var(--soft)}
+.menu{margin-inline-start:auto;display:flex;align-items:center;gap:2px;padding:6px;border-radius:999px;background:rgba(10,24,54,.5);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);transition:background .45s}
+.top.s .menu{background:transparent}
+.menu a{padding:9px 16px;border-radius:999px;font:400 14.5px "Alexandria",sans-serif;color:#fff;transition:color .3s}
+html[lang=en] .menu a{text-transform:uppercase;letter-spacing:.16em;font-size:12px}
+.menu a:hover,.menu a.on{color:#7cd3ff}
+.top.s .menu a{color:var(--ink)}.top.s .menu a:hover,.top.s .menu a.on{color:var(--sky)}
+.tools{display:flex;gap:10px}
+.lang{min-width:48px;min-height:48px;border-radius:50%;border:1px solid rgba(255,255,255,.4);background:rgba(10,24,54,.35);color:#fff;font:500 13px "Alexandria",sans-serif;cursor:pointer;transition:all .3s}
+.top.s .lang{border-color:var(--line);background:#fff;color:var(--ink)}
+.lang:hover{border-color:var(--sky)}
+.burger{display:none;width:48px;height:48px;border-radius:50%;border:0;background:rgba(10,24,54,.5);color:#fff;cursor:pointer}
+.top.s .burger{background:var(--off);color:var(--ink)}
+@media(max-width:1080px){
+ .menu{position:fixed;inset:0;flex-direction:column;justify-content:center;gap:8px;border-radius:0;background:rgba(10,24,54,.97)!important;opacity:0;pointer-events:none;transition:opacity .4s;margin:0}
+ .menu.open{opacity:1;pointer-events:auto}.menu a{font-size:22px;color:#fff!important}
+ html[lang=en] .menu a{font-size:16px}
+ .burger{display:grid;place-items:center}.tools{margin-inline-start:auto;position:relative;z-index:2}
+ .top:has(.menu.open) .burger,.top:has(.menu.open) .lang{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.3)}
+}
+@media(max-width:520px){.logo b,.logo small{display:none}}
+
+/* hero */
+.hero{position:relative;height:100svh;min-height:620px;overflow:hidden;background:#071127;color:#fff}
+.sl{position:absolute;inset:0;opacity:0;visibility:hidden;transition:opacity 1.2s var(--ease),visibility 1.2s}
+.sl.on{opacity:1;visibility:visible}
+.sl svg.sc{position:absolute;inset:0;width:100%;height:100%;transform:scale(1.08);transition:transform 9s linear}
+.sl.on svg.sc{transform:scale(1)}
+.sl::after{content:"";position:absolute;inset:0;background:linear-gradient(270deg,rgba(7,17,39,.88) 0%,rgba(7,17,39,.5) 45%,rgba(7,17,39,.1) 75%)}
+html[dir=ltr] .sl::after{background:linear-gradient(90deg,rgba(7,17,39,.88) 0%,rgba(7,17,39,.5) 45%,rgba(7,17,39,.1) 75%)}
+.cap{position:absolute;z-index:2;inset-inline-start:max(6vw,18px);bottom:clamp(120px,19vh,200px);max-width:min(780px,88vw)}
+.cap .k{font:400 14px "Alexandria",sans-serif;color:#7cd3ff;display:flex;align-items:center;gap:12px}
+.cap .k::before{content:"";width:34px;height:1px;background:#7cd3ff}
+html[lang=en] .cap .k{text-transform:uppercase;letter-spacing:.24em;font-size:12px}
+.cap h1{color:#fff;font-size:clamp(32px,4.4vw,62px);line-height:1.3;font-weight:600;margin-top:18px}
+html[lang=en] .cap h1{text-transform:uppercase;letter-spacing:.12em;font-size:clamp(28px,4.4vw,58px);line-height:1.18}
+.cap p{color:#cdd8ea;font-size:clamp(16px,1.4vw,19px);margin-top:20px;max-width:54ch}
+.cap .pill{margin-top:34px}
+.cap>*{opacity:0;transform:translateY(26px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.sl.on .cap>*{opacity:1;transform:none}
+.sl.on .cap>*:nth-child(2){transition-delay:.12s}.sl.on .cap>*:nth-child(3){transition-delay:.24s}.sl.on .cap>*:nth-child(4){transition-delay:.36s}
+.hctl{position:absolute;z-index:3;bottom:clamp(30px,6vh,56px);inset-inline:max(6vw,18px);display:flex;align-items:center;gap:28px}
+.dots{display:flex;gap:14px;flex:1;max-width:520px}
+.dots button{flex:1;background:none;border:0;padding:14px 0;cursor:pointer;color:rgba(255,255,255,.6);font:400 12.5px "Alexandria",sans-serif;text-align:start}
+.dots button i{display:block;height:2px;background:rgba(255,255,255,.22);margin-bottom:10px;position:relative;overflow:hidden}
+.dots button i::after{content:"";position:absolute;inset:0;background:#fff;transform:scaleX(0);transform-origin:right}
+html[dir=ltr] .dots button i::after{transform-origin:left}
+.dots button.on{color:#fff}
+.dots button.on i::after{animation:fill 7s linear forwards}
+.hero.pause .dots button.on i::after{animation-play-state:paused}
+@keyframes fill{to{transform:scaleX(1)}}
+.arr{display:flex;gap:10px;margin-inline-start:auto}
+.arr button{width:52px;height:52px;border-radius:50%;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.04);color:#fff;cursor:pointer;display:grid;place-items:center;transition:all .3s}
+.arr button:hover{background:#fff;color:var(--ink)}
+.scroll{position:absolute;z-index:3;inset-inline-end:max(4vw,18px);bottom:150px;writing-mode:vertical-rl;font:400 11px "Alexandria",sans-serif;letter-spacing:.3em;color:rgba(255,255,255,.6);display:flex;align-items:center;gap:14px}
+.scroll::after{content:"";width:1px;height:60px;background:linear-gradient(rgba(255,255,255,.6),transparent)}
+@media(max-width:700px){.sl::after,html[dir=ltr] .sl::after{background:linear-gradient(180deg,rgba(7,17,39,.35) 0%,rgba(7,17,39,.75) 40%,rgba(7,17,39,.95) 70%)}.scroll{display:none}.dots button span{display:none}.hctl{gap:16px}.arr button{width:46px;height:46px}}
+
+/* about */
+.ab{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(40px,7vw,110px);align-items:start}
+.ab h3{font-size:clamp(24px,2.4vw,30px);font-weight:500;margin-bottom:22px}
+.ab h3 i{color:var(--sky);font-style:normal}
+.ab p+p{margin-top:14px}
+.svc h4{font-size:20px;margin-bottom:28px;font-weight:500}
+.svc .g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px 18px}
+.svc .g div{text-align:center}
+.svc svg{width:46px;height:46px;color:var(--sky);margin:0 auto 12px;display:block;transition:transform .5s var(--ease)}
+.svc .g div:hover svg{transform:translateY(-6px)}
+.svc b{display:block;font:500 14.5px/1.5 "Alexandria",sans-serif;color:var(--ink)}
+html[lang=en] .svc b{text-transform:uppercase;letter-spacing:.1em;font-size:12px}
+@media(max-width:900px){.ab{grid-template-columns:1fr}}
+@media(max-width:420px){.svc .g{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* counters */
+.cnt{background:var(--off)}
+.cnt .w{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;padding-block:clamp(48px,6vw,80px)}
+.cnt .w>div{text-align:center}
+.cnt b{display:block;font:300 clamp(44px,5.4vw,72px)/1 "Alexandria",sans-serif;color:var(--ink);direction:ltr}
+.cnt b em{font-style:normal;color:var(--sky)}
+.cnt .w>div>span{display:block;margin-top:12px;font-size:15px}
+@media(max-width:760px){.cnt .w{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:40px}}
+
+/* panels */
+.pan{display:flex;gap:10px;height:clamp(460px,62vh,620px)}
+.pn{position:relative;flex:1;border-radius:22px;overflow:hidden;cursor:pointer;transition:flex .8s var(--ease),height .7s var(--ease);background:#0E2147;color:#fff;isolation:isolate}
+.pn.on{flex:4.2}
+.pn>img,.pn>svg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform 1.2s var(--ease)}
+.pn:hover>img,.pn:hover>svg{transform:scale(1.05)}
+.pn::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(7,17,39,.3),rgba(7,17,39,.92))}
+.pn .v{position:absolute;bottom:28px;left:50%;translate:-50% 0;writing-mode:vertical-rl;font:500 15px "Alexandria",sans-serif;white-space:nowrap;transition:opacity .4s}
+html[lang=en] .pn .v{text-transform:uppercase;letter-spacing:.22em;font-size:12.5px;rotate:180deg}
+.pn.on .v{opacity:0}
+.pn .bd{position:absolute;inset-inline:0;bottom:0;padding:clamp(22px,3vw,40px);opacity:0;transform:translateY(20px);transition:opacity .5s .2s,transform .6s .2s var(--ease);pointer-events:none}
+.pn.on .bd{opacity:1;transform:none;pointer-events:auto}
+.pn .bd small{color:#7cd3ff;font:400 13px "Alexandria",sans-serif}
+.pn.fire .bd small{color:#ff8a80}
+.pn h3{color:#fff;font-size:clamp(22px,2.4vw,32px);margin:6px 0 12px;font-weight:500}
+.pn .bd p{color:#d2dcec;font-size:15.5px;max-width:54ch}
+.pn ul{list-style:none;padding:0;margin:16px 0 0;display:flex;flex-wrap:wrap;gap:8px}
+.pn li{font-size:13.5px;padding:5px 14px;border-radius:999px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.18)}
+.pn .num{position:absolute;top:22px;inset-inline-start:24px;font:300 14px "Alexandria",sans-serif;color:rgba(255,255,255,.7)}
+@media(max-width:860px){.pan{flex-direction:column;height:auto}.pn{flex:none;height:84px}.pn.on{height:470px;flex:none}
+ .pn .v{writing-mode:horizontal-tb;rotate:none!important;left:auto;translate:0 -50%;bottom:auto;top:50%;inset-inline-start:24px}.pn .num{inset-inline-start:auto;inset-inline-end:24px;top:30px}}
+
+/* fire list */
+.fl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line)}
+.fl>div{padding:34px 28px;border-bottom:1px solid var(--line);border-inline-end:1px solid var(--line);transition:background .4s}
+.fl>div:nth-child(3n){border-inline-end:0}
+.fl>div:hover{background:var(--off)}
+.fl svg{width:40px;height:40px;color:var(--fire);margin-bottom:18px}
+.fl h3{font-size:19px;font-weight:500}
+.fl small{display:block;font:400 12.5px "Alexandria",sans-serif;color:var(--soft);letter-spacing:.06em;margin:4px 0 10px}
+.fl p{font-size:15.5px}
+@media(max-width:900px){.fl{grid-template-columns:repeat(2,minmax(0,1fr))}.fl>div:nth-child(3n){border-inline-end:1px solid var(--line)}.fl>div:nth-child(2n){border-inline-end:0}}
+@media(max-width:560px){.fl{grid-template-columns:1fr}.fl>div{border-inline-end:0!important;padding-inline:4px}}
+.mt{margin-top:48px;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:20px}
+.mt>div{border-radius:22px;padding:clamp(26px,3vw,40px)}
+.mt .d{background:var(--ink);color:#c8d3e6}
+.mt .d h3{color:#fff;font-size:22px;margin-bottom:12px}
+.mt ul{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:12px}
+.mt li{display:flex;gap:14px;align-items:center;color:#fff}
+.mt li::before{content:"";flex:none;width:8px;height:8px;border-radius:50%;background:var(--fire);box-shadow:0 0 0 5px rgba(226,56,47,.2)}
+.mt .l{background:var(--off)}
+.mt .l h3{font-size:22px;margin-bottom:16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{padding:8px 16px;border-radius:999px;background:#fff;border:1px solid var(--line);font-size:14.5px;color:var(--ink)}
+@media(max-width:860px){.mt{grid-template-columns:1fr}}
+
+/* projects slider */
+.prj{background:var(--off)}
+.ptop{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:40px;flex-wrap:wrap}
+.ptop .head{text-align:start;margin:0}
+.ptop .line{margin-inline:0}
+.pnav{display:flex;gap:10px}
+.pnav button{width:54px;height:54px;border-radius:50%;border:1px solid #d5dbe5;background:#fff;color:var(--ink);cursor:pointer;display:grid;place-items:center;transition:all .3s}
+.pnav button:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+.track{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-block:6px 20px}
+.track::-webkit-scrollbar{display:none}
+.card{flex:0 0 min(560px,86%);scroll-snap-align:start;background:#fff;border-radius:24px;overflow:hidden;transition:transform .5s var(--ease),box-shadow .5s}
+.card:hover{transform:translateY(-6px);box-shadow:0 30px 60px -30px rgba(14,33,71,.35)}
+.card svg{display:block;width:100%;height:auto;aspect-ratio:16/9}
+.card .in{padding:26px 30px 30px}
+.card .tg{font:400 12.5px "Alexandria",sans-serif;color:var(--sky)}
+html[lang=en] .card .tg{text-transform:uppercase;letter-spacing:.2em;font-size:11px}
+.card h3{font-size:21px;margin:6px 0 14px}
+.card .sc{display:flex;flex-wrap:wrap;gap:8px}
+.card .sc>span{font-size:14px;padding:6px 14px;border-radius:999px;background:#eaf5fc;color:var(--blue)}
+.card .sc>span.f{background:#fdeceb;color:#b3241d}
+.note{font-size:13.5px;color:var(--soft);margin-top:14px}
+
+/* process */
+.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));position:relative}
+.steps::before{content:"";position:absolute;top:36px;inset-inline:10%;height:1px;background:var(--line)}
+.steps .bar{position:absolute;top:36px;inset-inline-start:10%;height:1px;width:0;background:var(--sky);transition:width 2s .3s var(--ease)}
+.steps.in .bar{width:80%}
+.st{text-align:center;padding-inline:8px;position:relative}
+.st .c{width:72px;height:72px;border-radius:50%;margin:0 auto 20px;background:#fff;border:1px solid var(--line);display:grid;place-items:center;color:var(--sky);transition:all .5s var(--ease)}
+.st:hover .c{background:var(--sky);color:#fff;border-color:var(--sky);transform:scale(1.06)}
+.st .c svg{width:30px;height:30px}
+.st b{display:block;font:500 16.5px "Alexandria",sans-serif;color:var(--ink)}
+.st small{font:400 12.5px "Alexandria",sans-serif;color:var(--soft)}
+@media(max-width:820px){.steps{grid-template-columns:1fr;gap:8px}.steps::before,.steps .bar{display:none}.st{display:flex;gap:20px;align-items:center;text-align:start}.st .c{margin:0;flex:none}}
+
+/* wordmark */
+.wm{background:var(--ink);color:#fff;overflow:hidden}
+.wm .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:40px;align-items:center;padding-block:clamp(70px,9vw,130px)}
+.wm .big{display:flex;align-items:center;gap:clamp(16px,3vw,40px);direction:ltr}
+.wm .big img{width:clamp(100px,14vw,200px)}
+.wm .big span{font:600 clamp(76px,12vw,180px)/.9 "Alexandria",sans-serif;letter-spacing:-.02em;color:#fff}
+.wm .big span i{font-style:normal;color:var(--sky)}
+.wm h2{color:#fff;font-size:clamp(24px,2.8vw,38px);font-weight:400;line-height:1.4}
+.wm h2 em{font-style:normal;color:#7cd3ff}
+.wm p{color:#b9c6dc;margin-top:18px}
+@media(max-width:900px){.wm .w{grid-template-columns:1fr}}
+
+/* marquee */
+.mq{overflow:hidden;border-bottom:1px solid var(--line);padding-block:26px;direction:ltr}
+.mq .r{display:flex;width:max-content;animation:mq 45s linear infinite}
+.mq:hover .r{animation-play-state:paused}
+.mq .r>span{display:flex;align-items:center;gap:22px;padding-inline:22px;font:400 clamp(20px,2.2vw,28px) "Alexandria","IBM Plex Sans Arabic",sans-serif;color:var(--ink);white-space:nowrap}
+.mq .r>span::after{content:"";width:8px;height:8px;border-radius:50%;background:var(--sky)}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* why */
+.why{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px}
+.why>div{padding:30px 24px;border-radius:20px;background:var(--off);transition:background .4s,transform .5s var(--ease),opacity 1s var(--ease)}
+.why>div:hover{background:var(--ink);transform:translateY(-6px)}
+.why>div:hover b{color:#fff}.why>div:hover>span{color:#b9c6dc}
+.why i{display:block;font:300 15px "Alexandria",sans-serif;color:var(--sky);font-style:normal;margin-bottom:26px}
+.why b{display:block;font:500 18px "Alexandria",sans-serif;color:var(--ink);margin-bottom:8px;transition:color .4s}
+.why>div>span{font-size:15px;transition:color .4s}
+@media(max-width:1000px){.why{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.why{grid-template-columns:1fr}}
+
+/* field gallery */
+.gal{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));grid-auto-rows:170px;gap:12px;grid-auto-flow:dense}
+.gal figure{margin:0;border-radius:16px;overflow:hidden;position:relative}
+.gal figure:nth-child(1){grid-column:span 2;grid-row:span 2}
+.gal figure:nth-child(6),.gal figure:nth-child(10){grid-column:span 2}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform 1s var(--ease)}
+.gal figure:hover img{transform:scale(1.07)}
+.gal figcaption{position:absolute;inset-inline:0;bottom:0;padding:30px 14px 12px;background:linear-gradient(transparent,rgba(7,17,39,.85));color:#fff;font-size:13.5px;opacity:0;transform:translateY(8px);transition:all .4s}
+.gal figure:hover figcaption,.gal figure:focus-within figcaption{opacity:1;transform:none}
+@media(max-width:860px){.gal{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:150px}.gal figure:nth-child(6),.gal figure:nth-child(10){grid-column:auto}.gal figcaption{opacity:1;transform:none}}
+
+/* contact */
+.ct{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.4fr);gap:clamp(32px,6vw,90px)}
+.ci{display:grid;gap:22px;align-content:start}
+.ci>div{display:flex;gap:14px}
+.ci svg{flex:none;width:22px;height:22px;color:var(--sky);margin-top:5px}
+.ci small{display:block;font:400 12.5px "Alexandria",sans-serif;color:var(--soft)}
+.ci a,.ci b{color:var(--ink);font-weight:400}
+.ci a:hover{color:var(--sky)}
+.ltr{direction:ltr;unicode-bidi:isolate;display:inline-block}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+form .f{grid-column:1/-1}
+input,select,textarea{width:100%;font:300 16px/1.5 inherit;font-family:inherit;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 18px;min-height:56px;transition:border-color .3s,box-shadow .3s}
+input:focus,select:focus,textarea:focus{border-color:var(--sky);outline:none;box-shadow:0 0 0 4px rgba(26,154,215,.12)}
+input::placeholder,textarea::placeholder{color:var(--soft)}
+html[dir=rtl] #f-phone::placeholder{text-align:right}
+textarea{min-height:140px;resize:vertical}
+form .pill{justify-self:end;grid-column:1/-1}
+.sent{grid-column:1/-1;display:none;background:#eaf6fd;color:var(--ink);padding:14px 18px;border-radius:14px;font-size:15px}
+.sent a{color:var(--blue);font-weight:500;text-decoration:underline}
+@media(max-width:860px){.ct{grid-template-columns:1fr}}
+@media(max-width:480px){form{grid-template-columns:1fr}}
+
+footer{border-top:1px solid var(--line);padding:40px max(5vw,18px) 34px}
+footer .w{display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;align-items:center;padding:0}
+footer .fl2{display:flex;align-items:center;gap:14px}
+footer .mk{width:50px;height:50px;border-radius:12px;background:var(--ink);display:grid;place-items:center;flex:none}
+footer .mk img{width:32px}
+footer .fl2 b{display:block;font:500 15px "Alexandria",sans-serif;color:var(--ink)}
+footer .fl2 small{font-size:12.5px;color:var(--soft)}
+footer .lg{font-size:13px;color:var(--soft);text-align:end}
+
+/* reveal */
+.js .rv{opacity:0;transform:translateY(36px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.js .rv.in{opacity:1;transform:none}
+.js .rv.d1{transition-delay:.1s}.js .rv.d2{transition-delay:.2s}.js .rv.d3{transition-delay:.3s}
+.js .rv .line{transform:scaleX(0);transition:transform 1s .3s var(--ease)}.js .rv.in .line{transform:scaleX(1)}
+.prog{position:fixed;top:0;inset-inline-start:0;height:2px;background:var(--sky);z-index:60;width:0}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.js .rv,.js .rv .line{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="prog" id="prog"></div>
+
+<header class="top" id="top">
+ <a class="logo" href="#home" aria-label="Seil">
+  <span class="mk"><img src="img/logo-light.png" alt=""></span>
+  <span><b class="a">سيل البيانات التجارية</b><b class="e">Seil Data Trading</b><small>SEIL DATA TRADING CO</small></span>
+ </a>
+ <nav class="menu" id="menu">
+  <a href="#home" class="on"><span class="a">الرئيسية</span><span class="e">Home</span></a>
+  <a href="#about"><span class="a">من نحن</span><span class="e">About</span></a>
+  <a href="#solutions"><span class="a">حلولنا</span><span class="e">Solutions</span></a>
+  <a href="#projects"><span class="a">مشاريعنا</span><span class="e">Projects</span></a>
+  <a href="#process"><span class="a">آلية العمل</span><span class="e">Process</span></a>
+  <a href="#contact"><span class="a">تواصل معنا</span><span class="e">Contact</span></a>
+ </nav>
+ <div class="tools">
+  <button class="lang" id="lang" type="button" aria-label="Language"><span class="a">EN</span><span class="e">ع</span></button>
+  <button class="burger" id="burger" type="button" aria-label="Menu" aria-expanded="false"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 8h16M4 16h16"/></svg></button>
+ </div>
+</header>
+
+<main>
+<section class="hero" id="home" aria-roledescription="carousel">
+ <div class="sl on">
+  <svg class="sc" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+   <defs>
+    <linearGradient id="h1c" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b1a3d"/><stop offset="1" stop-color="#132c5c"/></linearGradient>
+    <linearGradient id="h1f" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d1f45"/><stop offset="1" stop-color="#050c1e"/></linearGradient>
+    <radialGradient id="h1g" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ff6b5f" stop-opacity=".5"/><stop offset="1" stop-color="#ff6b5f" stop-opacity="0"/></radialGradient>
+    <radialGradient id="h1v" cx=".5" cy=".48" r=".5"><stop offset="0" stop-color="#7cd3ff" stop-opacity=".4"/><stop offset="1" stop-color="#7cd3ff" stop-opacity="0"/></radialGradient>
+   </defs>
+   <path d="M0 0h1600L1000 330H600z" fill="url(#h1c)"/>
+   <path d="M0 900h1600L1000 560H600z" fill="url(#h1f)"/>
+   <path d="M0 0L600 330V560L0 900z" fill="#0a1836"/>
+   <path d="M1600 0L1000 330V560L1600 900z" fill="#0c1c40"/>
+   <rect x="600" y="330" width="400" height="230" fill="#102654"/>
+   <rect x="600" y="330" width="400" height="230" fill="url(#h1v)"/>
+   <g stroke="#1d3a72" stroke-width="2" fill="none" opacity=".7">
+    <path d="M0 900L600 560M1600 900L1000 560M300 900L700 560M1300 900L900 560M800 900V560"/>
+    <path d="M150 815H1450M330 712H1270M455 640H1145M540 592H1060"/>
+   </g>
+   <path d="M90 52H1510" stroke="#E2382F" stroke-width="22" stroke-linecap="round"/>
+   <path d="M90 46H1510" stroke="#ff7a6f" stroke-width="5" stroke-linecap="round" opacity=".7"/>
+   <path d="M330 152H1270" stroke="#E2382F" stroke-width="13" stroke-linecap="round"/>
+   <path d="M470 222H1130" stroke="#c62b23" stroke-width="8" stroke-linecap="round"/>
+   <path d="M560 276H1040" stroke="#a82019" stroke-width="5" stroke-linecap="round"/>
+   <path d="M800 0V330" stroke="#c62b23" stroke-width="10"/>
+   <g fill="#ffb3ac">
+    <g transform="translate(320 62)"><rect x="-5" width="10" height="22"/><path d="M-22 22h44l-8 14h-28z"/></g>
+    <g transform="translate(800 62)"><rect x="-5" width="10" height="22"/><path d="M-22 22h44l-8 14h-28z"/></g>
+    <g transform="translate(1280 62)"><rect x="-5" width="10" height="22"/><path d="M-22 22h44l-8 14h-28z"/></g>
+    <g transform="translate(560 158) scale(.6)"><rect x="-5" width="10" height="22"/><path d="M-22 22h44l-8 14h-28z"/></g>
+    <g transform="translate(1040 158) scale(.6)"><rect x="-5" width="10" height="22"/><path d="M-22 22h44l-8 14h-28z"/></g>
+    <g transform="translate(680 226) scale(.4)"><rect x="-5" width="10" height="22"/><path d="M-22 22h44l-8 14h-28z"/></g>
+    <g transform="translate(920 226) scale(.4)"><rect x="-5" width="10" height="22"/><path d="M-22 22h44l-8 14h-28z"/></g>
+   </g>
+   <g stroke="#9fd4f1" stroke-width="3" stroke-linecap="round" opacity=".55" stroke-dasharray="2 18">
+    <path d="M800 100L700 420M800 100L760 440M800 100L840 440M800 100L900 420M800 100L640 380M800 100L960 380"><animate attributeName="stroke-dashoffset" values="0;-40" dur="1.2s" repeatCount="indefinite"/></path>
+   </g>
+   <circle cx="1280" cy="140" r="150" fill="url(#h1g)"/>
+   <g transform="translate(430 470)"><rect x="-46" y="-60" width="92" height="120" rx="10" fill="#E2382F"/><circle r="24" fill="#ffd2cd"/><circle r="12" fill="#E2382F"/></g>
+   <g transform="translate(250 600)"><rect x="-36" width="72" height="220" rx="36" fill="#c62b23"/><rect x="-36" width="22" height="220" rx="11" fill="#ff6b5f" opacity=".7"/><rect x="-12" y="-34" width="24" height="36" fill="#8a93a3"/><path d="M12 -22h40v10" stroke="#111" stroke-width="10" fill="none"/></g>
+   <g fill="#e9eef6"><ellipse cx="560" cy="80" rx="30" ry="10"/><ellipse cx="1040" cy="80" rx="30" ry="10"/></g>
+   <circle cx="560" cy="88" r="4" fill="#ff4d40"><animate attributeName="opacity" values="1;.2;1" dur="2s" repeatCount="indefinite"/></circle>
+  </svg>
+  <div class="cap">
+   <span class="k"><span class="a">أنظمة الوقاية والإنذار من الحريق</span><span class="e">Fire protection</span></span>
+   <h1><span class="a">حماية تبدأ من التصميم وتنتهي بالتسليم للدفاع المدني</span><span class="e">Protection from design to Civil Defense handover</span></h1>
+   <p><span class="a">شبكات الإطفاء والرش الآلي، وأنظمة الإنذار، ومضخات الحريق، وأنظمة الإخماد، وفق اشتراطات الدفاع المدني وكود البناء السعودي.</span><span class="e">Sprinkler networks, fire alarm, fire pumps and suppression systems, to Civil Defense requirements and the Saudi Building Code.</span></p>
+   <a class="pill" href="#solutions"><span class="a">اكتشف المزيد</span><span class="e">Discover more</span><svg class="flip" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M19 12H5m6-6-6 6 6 6"/></svg></a>
+  </div>
+ </div>
+ <div class="sl">
+  <svg class="sc" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+   <defs>
+    <radialGradient id="h2v" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#1A9AD7" stop-opacity=".55"/><stop offset="1" stop-color="#1A9AD7" stop-opacity="0"/></radialGradient>
+    <linearGradient id="h2r" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0b1838"/><stop offset="1" stop-color="#13295A"/></linearGradient>
+    <linearGradient id="h2l" x1="1" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#0b1838"/><stop offset="1" stop-color="#13295A"/></linearGradient>
+   </defs>
+   <rect width="1600" height="900" fill="#050c1e"/>
+   <path d="M0 0h1600L960 380H640z" fill="#0a1634"/>
+   <path d="M0 900h1600L960 520H640z" fill="#071027"/>
+   <rect x="640" y="380" width="320" height="140" fill="#0f2a5c"/>
+   <ellipse cx="800" cy="450" rx="420" ry="260" fill="url(#h2v)"/>
+   <g id="racksL"></g><g id="racksR"></g>
+   <g stroke="#7cd3ff" stroke-width="3" fill="none" stroke-linecap="round" opacity=".8" stroke-dasharray="4 26"><path d="M0 880L640 520"><animate attributeName="stroke-dashoffset" values="0;-60" dur="1.6s" repeatCount="indefinite"/></path><path d="M1600 880L960 520"><animate attributeName="stroke-dashoffset" values="0;-60" dur="1.6s" repeatCount="indefinite"/></path></g>
+   <g transform="translate(740 40)"><path d="M0 0h120v40a60 60 0 0 1-120 0z" fill="#e9eef6"/><circle cx="60" cy="48" r="20" fill="#0a1836"/><circle cx="60" cy="48" r="8" fill="#1A9AD7"/></g>
+  </svg>
+  <div class="cap">
+   <span class="k"><span class="a">التيار المنخفض وتقنية المعلومات</span><span class="e">Low current &amp; IT</span></span>
+   <h1><span class="a">أمن واتصال موثوق على مدار الساعة</span><span class="e">Security and connectivity, around the clock</span></h1>
+   <p><span class="a">كاميرات المراقبة، والشبكات والاتصالات، والتمديدات المنظمة، والتحكم بالدخول، وأنظمة الصوت، بمنتجات من علامات عالمية.</span><span class="e">CCTV, networking, structured cabling, access control and sound systems, with products from global brands.</span></p>
+   <a class="pill" href="#solutions"><span class="a">اكتشف المزيد</span><span class="e">Discover more</span><svg class="flip" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M19 12H5m6-6-6 6 6 6"/></svg></a>
+  </div>
+ </div>
+ <div class="sl">
+  <svg class="sc" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+   <defs>
+    <linearGradient id="h3s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#050c1e"/><stop offset=".7" stop-color="#0f2a5c"/><stop offset="1" stop-color="#1A6FA8"/></linearGradient>
+    <radialGradient id="h3g" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#7cd3ff" stop-opacity=".6"/><stop offset="1" stop-color="#7cd3ff" stop-opacity="0"/></radialGradient>
+   </defs>
+   <rect width="1600" height="900" fill="url(#h3s)"/>
+   <g id="city"></g>
+   <circle cx="560" cy="380" r="260" fill="url(#h3g)" opacity=".6"/>
+   <g id="net" stroke="#7cd3ff" stroke-width="1.5" fill="none" opacity=".55"></g>
+   <g transform="translate(560 380)">
+    <path d="M0-110L95-55V55L0 110-95 55V-55z" fill="rgba(10,24,54,.75)" stroke="#7cd3ff" stroke-width="4"/>
+    <path d="M-40 10L0-28 40 10V44h-80z" fill="none" stroke="#fff" stroke-width="7" stroke-linejoin="round"/>
+    <circle cy="18" r="12" fill="none" stroke="#7cd3ff" stroke-width="5"/>
+   </g>
+  </svg>
+  <div class="cap">
+   <span class="k"><span class="a">المنازل والمباني الذكية</span><span class="e">Smart homes &amp; buildings</span></span>
+   <h1><span class="a">مبناك كله، من تطبيق واحد</span><span class="e">Your whole building, in one app</span></h1>
+   <p><span class="a">تحكم بالإضاءة والتكييف والستائر والأمن والأجهزة المنزلية، لراحة أكبر واستهلاك أقل للطاقة.</span><span class="e">Control lighting, AC, curtains, security and appliances, for more comfort and lower energy use.</span></p>
+   <a class="pill" href="#solutions"><span class="a">اكتشف المزيد</span><span class="e">Discover more</span><svg class="flip" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M19 12H5m6-6-6 6 6 6"/></svg></a>
+  </div>
+ </div>
+ <div class="hctl">
+  <div class="dots" id="dots">
+   <button type="button" class="on"><i></i><span class="a">الحريق</span><span class="e">Fire</span></button>
+   <button type="button"><i></i><span class="a">التيار المنخفض</span><span class="e">Low current</span></button>
+   <button type="button"><i></i><span class="a">المباني الذكية</span><span class="e">Smart</span></button>
+  </div>
+  <div class="arr">
+   <button type="button" id="hp" aria-label="Previous"><svg class="flip" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></button>
+   <button type="button" id="hn" aria-label="Next"><svg class="flip" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M19 12H5m6-6-6 6 6 6"/></svg></button>
+  </div>
+ </div>
+ <div class="scroll">SCROLL</div>
+</section>
+
+<section class="sec" id="about">
+ <div class="w">
+  <div class="head rv"><h2><span class="a">من نحن</span><span class="e">About Seil</span></h2><span class="line"></span></div>
+  <div class="ab">
+   <div class="rv">
+    <h3><span class="a">شريك تقني متكامل، من الدراسة حتى الصيانة<i>.</i></span><span class="e">One integrated technology partner<i>.</i></span></h3>
+    <p><span class="a">شركة سيل البيانات التجارية شركة سعودية متخصصة في تقديم الحلول المتكاملة لأنظمة الوقاية والإنذار من الحريق، وأنظمة التيار المنخفض وتقنية المعلومات، والمنازل والمباني الذكية.</span><span class="e">Seil Data Trading Company is a Saudi company specializing in integrated fire protection, low current and IT, and smart building solutions.</span></p>
+    <p><span class="a">نرافق عملاءنا في جميع مراحل المشروع، من الدراسة والتصميم إلى التوريد والتركيب والتشغيل، ثم الصيانة والدعم الفني بعد التسليم، عبر جهة واحدة مسؤولة عن المشروع بالكامل.</span><span class="e">We support clients through every stage, from study and design to supply, installation and commissioning, then maintenance and support after handover, with one party accountable for the whole project.</span></p>
+    <p><span class="a">رؤيتنا أن نكون الشركة الرائدة في الحلول التقنية المتكاملة بمعايير عالمية، بما يواكب رؤية المملكة 2030.</span><span class="e">Our vision is to be the leading provider of integrated technology solutions built on global standards, in step with Saudi Vision 2030.</span></p>
+   </div>
+   <div class="svc rv d2">
+    <h4><span class="a">خدماتنا:</span><span class="e">Our services:</span></h4>
+    <div class="g" id="svcg"></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="cnt">
+ <div class="w">
+  <div class="rv"><b>2021</b><span class="a">سنة التأسيس</span><span class="e">Founded</span></div>
+  <div class="rv d1"><b><em>+</em><span data-n="20">20</span></b><span class="a">مشروعاً منفذاً</span><span class="e">Projects delivered</span></div>
+  <div class="rv d2"><b data-n="3">3</b><span class="a">تخصصات تحت سقف واحد</span><span class="e">Disciplines under one roof</span></div>
+  <div class="rv d3"><b data-n="9">9</b><span class="a">قطاعات نخدمها</span><span class="e">Sectors served</span></div>
+ </div>
+</section>
+
+<section class="sec" id="solutions">
+ <div class="w">
+  <div class="head rv"><h2><span class="a">حلولنا</span><span class="e">Our solutions</span></h2><span class="line"></span>
+   <p><span class="a">ستة أنظمة رئيسية، يصممها وينفذها ويصونها فريق واحد.</span><span class="e">Six core systems, designed, installed and maintained by one team.</span></p></div>
+  <div class="pan rv" id="pan"></div>
+ </div>
+</section>
+
+<section class="sec" id="fire" style="padding-top:0">
+ <div class="w">
+  <div class="head rv"><h2><span class="a">أنظمة الحريق</span><span class="e">Fire protection</span></h2><span class="line" style="background:var(--fire)"></span>
+   <p><span class="a">نصمم وننفذ أنظمة الوقاية والحماية من الحريق للمباني السكنية والتجارية والصناعية، ونتولى الصيانة الدورية والتسليم للدفاع المدني.</span><span class="e">We design and install fire protection for residential, commercial and industrial buildings, and handle periodic maintenance and Civil Defense handover.</span></p></div>
+  <div class="fl rv" id="fl"></div>
+  <div class="mt">
+   <div class="d rv"><h3><span class="a">عقود الصيانة الدورية</span><span class="e">Periodic maintenance contracts</span></h3>
+    <p><span class="a">عقد صيانة لأنظمة الإطفاء والإنذار مع شركة معتمدة، وهو من متطلبات إصدار رخصة السلامة وتجديدها، ويضمن جاهزية الأنظمة على مدار العام.</span><span class="e">A maintenance contract with an approved company is required to issue and renew the safety licence, and keeps systems ready all year.</span></p>
+    <ul><li><span class="a">زيارات فحص دورية مع تقرير مصوّر</span><span class="e">Periodic inspections with a photo report</span></li><li><span class="a">فحص الطفايات وتعبئتها</span><span class="e">Extinguisher inspection and refilling</span></li><li><span class="a">استجابة سريعة للأعطال</span><span class="e">Fast fault response</span></li></ul></div>
+   <div class="l rv d1"><h3><span class="a">المنشآت التي نخدمها</span><span class="e">Facilities we serve</span></h3>
+    <div class="chips"><span class="a">المحلات والمعارض</span><span class="a">المستودعات والمصانع</span><span class="a">سكن العمال</span><span class="a">العمائر السكنية</span><span class="a">المطاعم والفنادق</span><span class="a">المدارس والمكاتب</span>
+     <span class="e">Shops &amp; showrooms</span><span class="e">Warehouses &amp; factories</span><span class="e">Workers' housing</span><span class="e">Residential buildings</span><span class="e">Restaurants &amp; hotels</span><span class="e">Schools &amp; offices</span></div></div>
+  </div>
+ </div>
+</section>
+
+<section class="sec prj" id="projects">
+ <div class="w">
+  <div class="ptop rv">
+   <div class="head"><h2><span class="a">أبرز مشاريعنا</span><span class="e">Key projects</span></h2><span class="line"></span>
+    <p style="margin-inline:0"><span class="a">أكثر من 20 مشروعاً منذ 2021، من أبرزها:</span><span class="e">More than 20 projects since 2021. Highlights:</span></p></div>
+   <div class="pnav"><button type="button" id="pp" aria-label="Previous"><svg class="flip" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></button><button type="button" id="pn" aria-label="Next"><svg class="flip" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M19 12H5m6-6-6 6 6 6"/></svg></button></div>
+  </div>
+  <div class="track rv" id="track" tabindex="0">
+   <article class="card">
+    <svg viewBox="0 0 640 360" aria-hidden="true"><defs><linearGradient id="p1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfeaf9" stop-opacity=".95"/><stop offset="1" stop-color="#1A9AD7" stop-opacity=".4"/></linearGradient></defs>
+     <rect width="640" height="360" fill="#0E2147"/><rect y="262" width="640" height="98" fill="#0a1836"/><rect y="248" width="640" height="14" fill="#13295A"/>
+     <g fill="url(#p1)" stroke="#e6f5fd" stroke-width="2"><path d="M140 248v-90c0-16 18-22 18-40v-26h20v26c0 18 18 24 18 40v90z"/><path d="M222 248v-70c0-14 14-18 14-34v-20h18v20c0 16 14 20 14 34v70z"/><path d="M292 248v-110c0-20 22-26 22-48v-30h22v30c0 22 22 28 22 48v110z"/><path d="M382 248v-64c0-12 12-16 12-30v-16h16v16c0 14 12 18 12 30v64z"/></g>
+     <rect y="30" width="640" height="10" fill="#E2382F"/><g fill="#ffb3ac"><path d="M116 40h8v10h6l-3 6h-14l-3-6h6z"/><path d="M316 40h8v10h6l-3 6h-14l-3-6h6z"/><path d="M516 40h8v10h6l-3 6h-14l-3-6h6z"/></g>
+     <g transform="translate(490 130)"><rect width="90" height="118" rx="8" fill="#13295A" stroke="#2b5aa6"/><path d="M48 24l-14 30h14l-10 30 26-38H50l10-22z" fill="#f7c948"/></g>
+     <path d="M535 248v44H30" stroke="#1A9AD7" stroke-width="6" fill="none"/></svg>
+    <div class="in"><span class="tg"><span class="a">صناعي</span><span class="e">Industrial</span></span><h3><span class="a">شركة زجاج – المصنع الوطني لإنتاج العبوات الزجاجية</span><span class="e">Zujaj – National Factory for Glass Containers</span></h3>
+     <div class="sc"><span><span class="a">توصيل كابلات الجهد المتوسط</span><span class="e">Medium voltage cable connection</span></span><span class="f"><span class="a">تركيب نظام إطفاء</span><span class="e">Fire suppression installation</span></span></div></div>
+   </article>
+   <article class="card">
+    <svg viewBox="0 0 640 360" aria-hidden="true"><defs><radialGradient id="p2" cx=".45" cy=".6" r=".5"><stop offset="0" stop-color="#ffb347"/><stop offset=".5" stop-color="#E2382F" stop-opacity=".7"/><stop offset="1" stop-color="#E2382F" stop-opacity="0"/></radialGradient></defs>
+     <rect width="640" height="360" fill="#0E2147"/><rect y="282" width="640" height="78" fill="#0a1836"/><circle cx="290" cy="220" r="170" fill="url(#p2)" opacity=".45"/>
+     <rect y="40" width="640" height="16" fill="#13295A"/><rect x="380" y="56" width="70" height="16" rx="3" fill="#2b5aa6"/><path d="M415 72v112" stroke="#9fb3d4" stroke-width="3"/><path d="M402 184h26l-4 14c-2 10-16 10-18 0z" fill="none" stroke="#9fb3d4" stroke-width="4"/>
+     <g transform="translate(180 152)"><path d="M0 130V40C0 18 18 0 40 0h140c22 0 40 18 40 40v90z" fill="#2b5aa6"/><path d="M0 130V40C0 18 18 0 40 0h20v130z" fill="#3d6fc0"/><rect x="70" y="50" width="80" height="60" rx="30" fill="#ffb347"/><rect x="82" y="62" width="56" height="40" rx="20" fill="#fff1c9"/></g>
+     <g stroke="#7cd3ff" stroke-width="3" fill="none" stroke-dasharray="8 8"><path d="M440 240h120l-20-20M560 240l-20 20"/></g><rect x="490" y="244" width="110" height="38" rx="4" fill="none" stroke="#7cd3ff" stroke-width="2" stroke-dasharray="6 6"/></svg>
+    <div class="in"><span class="tg"><span class="a">صناعي</span><span class="e">Industrial</span></span><h3><span class="a">مسبك الرياض</span><span class="e">Riyadh Foundry</span></h3>
+     <div class="sc"><span><span class="a">فك ونقل الفرن</span><span class="e">Furnace dismantling and relocation</span></span></div></div>
+   </article>
+   <article class="card">
+    <svg viewBox="0 0 640 360" aria-hidden="true"><rect width="640" height="360" fill="#0E2147"/><rect y="290" width="640" height="70" fill="#0a1836"/>
+     <g fill="#13295A" stroke="#2b5aa6"><rect x="140" y="100" width="80" height="190" rx="4"/><rect x="230" y="100" width="80" height="190" rx="4"/><rect x="320" y="100" width="80" height="190" rx="4"/></g>
+     <g fill="#7cd3ff"><rect x="156" y="120" width="48" height="6"/><rect x="246" y="120" width="48" height="6"/><rect x="336" y="120" width="48" height="6"/></g><g fill="#38e08c"><circle cx="162" cy="144" r="4"/><circle cx="252" cy="144" r="4"/><circle cx="342" cy="144" r="4"/></g>
+     <path d="M0 44h640" stroke="#E2382F" stroke-width="10"/><g transform="translate(270 50)"><path d="M-8 0h16l6 14h-28z" fill="#ffb3ac"/><g stroke="#e9eef6" stroke-width="2" stroke-linecap="round" opacity=".7"><path d="M0 16l-40 30M0 16v34M0 16l40 30"/></g></g>
+     <g transform="translate(460 160)"><rect width="44" height="130" rx="22" fill="#E2382F"/><rect width="14" height="130" rx="7" fill="#ff6b5f"/><rect x="14" y="-18" width="16" height="20" fill="#9fb3d4"/></g><g transform="translate(520 160)"><rect width="44" height="130" rx="22" fill="#E2382F"/><rect width="14" height="130" rx="7" fill="#ff6b5f"/><rect x="14" y="-18" width="16" height="20" fill="#9fb3d4"/></g></svg>
+    <div class="in"><span class="tg"><span class="a">صناعي</span><span class="e">Industrial</span></span><h3><span class="a">شركة أرتكس للسجاد والموكيت</span><span class="e">Artex Carpets</span></h3>
+     <div class="sc"><span class="f"><span class="a">نظام إطفاء لغرف الكهرباء</span><span class="e">Fire suppression for electrical rooms</span></span></div></div>
+   </article>
+   <article class="card">
+    <svg viewBox="0 0 640 360" aria-hidden="true"><rect width="640" height="360" fill="#0E2147"/><rect y="280" width="640" height="80" fill="#0a1836"/>
+     <path d="M40 280V100l120-50 120 50v180" fill="#13295A" stroke="#2b5aa6" stroke-width="2"/>
+     <g transform="translate(160 220)"><circle r="56" fill="#2b5aa6"/><circle r="40" fill="#1A9AD7" opacity=".5"/><circle r="14" fill="#0a1836"/><g fill="none" stroke="#9fd4f1" stroke-width="2"><circle r="30"/><circle r="22"/></g></g>
+     <g transform="translate(320 280)"><rect y="-130" width="40" height="130" rx="4" fill="#e9eef6"/><rect x="8" y="-110" width="24" height="30" rx="3" fill="#0a1836"/><circle cx="20" cy="-95" r="6" fill="#38e08c"/><rect x="40" y="-74" width="250" height="16" rx="8" fill="#e9eef6"/><g fill="#E2382F"><rect x="80" y="-74" width="30" height="16"/><rect x="150" y="-74" width="30" height="16"/><rect x="220" y="-74" width="30" height="16"/></g></g></svg>
+    <div class="in"><span class="tg"><span class="a">صناعي</span><span class="e">Industrial</span></span><h3><span class="a">شركة مسك للكابلات</span><span class="e">Misk Cables</span></h3>
+     <div class="sc"><span><span class="a">بوابة إلكترونية للمستودع</span><span class="e">Electronic warehouse gate</span></span></div></div>
+   </article>
+  </div>
+  <p class="note"><span class="a">الصور في هذا القسم رسومات توضيحية وليست من المواقع الفعلية.</span><span class="e">Images in this section are illustrations, not site photos.</span></p>
+ </div>
+</section>
+
+<section class="sec" id="process">
+ <div class="w">
+  <div class="head rv"><h2><span class="a">آلية العمل</span><span class="e">How we work</span></h2><span class="line"></span>
+   <p><span class="a">خمس مراحل واضحة، من أول زيارة للموقع حتى التسليم للدفاع المدني.</span><span class="e">Five clear stages, from the first site visit to Civil Defense handover.</span></p></div>
+  <div class="steps rv" id="steps"><span class="bar"></span></div>
+ </div>
+</section>
+
+<section class="wm">
+ <div class="w">
+  <div class="big rv"><img src="img/logo-light.png" alt=""><span>SEIL<i>.</i></span></div>
+  <div class="rv d2">
+   <h2><span class="a">الحريق، والتيار المنخفض، والمباني الذكية، <em>في عرض واحد ومن جهة واحدة.</em></span><span class="e">Fire, low current and smart buildings, <em>in one offer from one partner.</em></span></h2>
+   <p><span class="a">نلتزم بأعلى معايير الجودة في كل مرحلة، من التخطيط والتصميم إلى التنفيذ والاختبار والدعم الفني بعد البيع.</span><span class="e">We hold every stage to the highest standard, from planning and design to installation, testing and after-sales support.</span></p>
+  </div>
+ </div>
+</section>
+
+<div class="mq" aria-label="Sectors"><div class="r" id="mq"></div></div>
+
+<section class="sec" id="why">
+ <div class="w">
+  <div class="head rv"><h2><span class="a">لماذا سيل</span><span class="e">Why Seil</span></h2><span class="line"></span></div>
+  <div class="why" id="whyg"></div>
+ </div>
+</section>
+
+<section class="sec" id="field" style="padding-top:0">
+ <div class="w">
+  <div class="head rv"><h2><span class="a">من الميدان</span><span class="e">From the field</span></h2><span class="line"></span>
+   <p><span class="a">صور حقيقية من أعمال فريقنا في التركيب والتنظيم.</span><span class="e">Real photos of our team's installation work.</span></p></div>
+  <div class="gal rv" id="gal"></div>
+ </div>
+</section>
+
+<section class="sec" id="contact" style="background:var(--off)">
+ <div class="w">
+  <div class="head rv"><h2><span class="a">تواصل معنا</span><span class="e">Get in touch</span></h2><span class="line"></span></div>
+  <div class="ct">
+   <div class="ci rv">
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></svg><span><small class="a">الجوال وواتساب</small><small class="e">Mobile &amp; WhatsApp</small><a class="ltr" href="tel:+966502775456">050 277 5456</a></span></div>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span><small class="a">البريد الإلكتروني</small><small class="e">Email</small><a class="ltr" href="mailto:mohammed@isldt.com">mohammed@isldt.com</a></span></div>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span><small class="a">العنوان</small><small class="e">Address</small>
+     <b class="a">الرياض، حي لبن، شارع الأمير أحمد بن عبدالعزيز، مبنى 2424، الرقم الفرعي 6646، الرمز البريدي 12933</b>
+     <b class="e">Prince Ahmed bin Abdulaziz St, Laban, Riyadh. Building 2424, Additional No. 6646, Postal Code 12933</b></span></div>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg><span><small class="a">السجل التجاري · الرقم الضريبي</small><small class="e">CR · VAT</small><b class="ltr">7039388843 · 312488411800003</b></span></div>
+   </div>
+   <form id="qf" class="rv d1" novalidate>
+    <input id="f-name" name="name" autocomplete="name" aria-label="Name">
+    <input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" aria-label="Mobile">
+    <select id="f-svc" name="svc" class="f" aria-label="Service"></select>
+    <textarea id="f-msg" name="msg" class="f" aria-label="Message"></textarea>
+    <p class="sent" id="sent"></p>
+    <button class="pill" type="submit"><span class="a">إرسال عبر واتساب</span><span class="e">Send via WhatsApp</span><svg class="flip" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M19 12H5m6-6-6 6 6 6"/></svg></button>
+   </form>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="w">
+  <div class="fl2"><span class="mk"><img src="img/logo-light.png" alt=""></span><span><b class="a">شركة سيل البيانات التجارية</b><b class="e">Seil Data Trading Company</b><small class="a">الرياض، المملكة العربية السعودية</small><small class="e">Riyadh, Saudi Arabia</small></span></div>
+  <div class="lg"><span class="a">© 2026 سيل البيانات التجارية. جميع الحقوق محفوظة.</span><span class="e">© 2026 Seil Data Trading. All rights reserved.</span><br><span class="ltr">CR 7039388843 · VAT 312488411800003</span></div>
+ </div>
+</footer>
+
+<script>
+{
+const root=document.documentElement;root.classList.add('js');
+const ic={
+ fire:'<path d="M12 22c4 0 7-2.7 7-6.6 0-3.4-2.3-5.6-3.6-7.4-.4 2-1.5 3-2.6 3.4.3-3.3-1-6.4-4.3-8.4.3 3.3-1.5 5.3-3 7.2C4.3 12.3 5 14 5 15.4 5 19.3 8 22 12 22z"/>',
+ pipe:'<path d="M3 7h18M3 7v4M21 7v4M8 7v5M16 7v5"/><path d="M6 12h4l-1 2H7zM14 12h4l-1 2h-2z"/><path d="M8 17v2M16 17v2M7 18l-1 2M9 18l1 2M15 18l-1 2M17 18l1 2"/>',
+ bell:'<path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15z"/><path d="M10 20a2 2 0 0 0 4 0"/>',
+ pump:'<circle cx="15" cy="12" r="5"/><circle cx="15" cy="12" r="1.5"/><path d="M2 10h8M2 14h8M10 8v8M5 20h16"/>',
+ ext:'<path d="M9 8h6v12a1 1 0 0 1-1 1h-4a1 1 0 0 1-1-1z"/><path d="M11 8V5h2v3M13 5h4l1 2M8 12H6"/>',
+ door:'<path d="M5 21V4a1 1 0 0 1 1-1h9l4 2v16"/><path d="M3 21h18M12 12h1M15 3v18"/>',
+ plan:'<rect x="3" y="3" width="18" height="18" rx="1.5"/><path d="M3 10h8v11M11 14h10M15 3v7"/>',
+ cam:'<path d="M3 7l13 4-1.5 4L2 11z"/><path d="M16 11l3-1v5l-4.5-.1M8 13l-1 4H4"/>',
+ net:'<rect x="9" y="3" width="6" height="5" rx="1"/><rect x="3" y="16" width="6" height="5" rx="1"/><rect x="15" y="16" width="6" height="5" rx="1"/><path d="M12 8v4M6 16v-4h12v4"/>',
+ key:'<rect x="5" y="3" width="14" height="18" rx="2"/><circle cx="12" cy="10" r="3"/><path d="M9 17h6"/>',
+ home:'<path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/>',
+ wrench:'<path d="M14.5 4a5 5 0 0 0 5.5 5.5L21 11l-9 9-3-3 9-9"/><path d="M4 20l4-4"/>',
+ eye:'<circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/>',
+ pen:'<path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13 7l4 4"/>',
+ truck:'<path d="M2 6h11v10H2zM13 10h5l3 3v3h-8"/><circle cx="6" cy="18" r="2"/><circle cx="17" cy="18" r="2"/>',
+ gauge:'<path d="M4 18a8 8 0 1 1 16 0"/><path d="M12 18l4-6"/>',
+ flag:'<path d="M5 21V4M5 4h11l-2 4 2 4H5"/>'
+};
+const svg=k=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ic[k]}</svg>`;
+const T=(a,e)=>`<span class="a">${a}</span><span class="e">${e}</span>`;
+const $=id=>document.getElementById(id);
+
+$('svcg').innerHTML=[['fire','أنظمة الحريق','Fire systems'],['cam','كاميرات المراقبة','CCTV'],['net','الشبكات','Networks'],['key','التحكم بالدخول','Access control'],['home','المنزل الذكي','Smart home'],['wrench','عقود الصيانة','Maintenance']].map(s=>`<div>${svg(s[0])}<b>${T(s[1],s[2])}</b></div>`).join('');
+
+const racks=(g,side)=>{let h='';for(let i=0;i<5;i++){const t=i/5,t2=(i+.8)/5;const x1=side<0?t*640:1600-t*640,x2=side<0?t2*640:1600-t2*640;const y1=40+t*355,y2=40+t2*355,b1=860-t*345,b2=860-t2*345;
+ h+=`<path d="M${x1} ${y1}L${x2} ${y2}V${b2}L${x1} ${b1}z" fill="url(#${side<0?'h2l':'h2r'})" stroke="#1d3a72"/>`;
+ for(let r=0;r<9;r++){const f=(r+1)/10;const ya=y1+(b1-y1)*f,yb=y2+(b2-y2)*f;h+=`<path d="M${x1+(x2-x1)*.15} ${ya+(yb-ya)*.15}L${x1+(x2-x1)*.85} ${ya+(yb-ya)*.85}" stroke="#2b5aa6" stroke-width="${3-t*2}"/>`;
+  if((r+i)%2==0)h+=`<circle cx="${x1+(x2-x1)*.25}" cy="${ya+(yb-ya)*.25-5}" r="${3.5-t*2}" fill="${(r*i)%3?'#38e08c':'#7cd3ff'}"><animate attributeName="opacity" values="1;.2;1" dur="${1+((r*7+i*3)%10)/5}s" repeatCount="indefinite"/></circle>`}}
+ g.innerHTML=h};
+racks($('racksL'),-1);racks($('racksR'),1);
+{let h='',x=0,s=7;const rnd=()=>(s=(s*9301+49297)%233280)/233280;
+ while(x<1600){const w=40+rnd()*90,ht=120+rnd()*360;h+=`<rect x="${x}" y="${900-ht}" width="${w}" height="${ht}" fill="#0a1836" stroke="#163266"/>`;
+  for(let y=900-ht+14;y<890;y+=22)for(let xx=x+8;xx<x+w-8;xx+=16)if(rnd()>.6)h+=`<rect x="${xx}" y="${y}" width="6" height="8" fill="#7cd3ff" opacity="${(.2+rnd()*.6).toFixed(2)}"/>`;x+=w+4}
+ h+='<path d="M1220 900V250l30-70 30 70v650z" fill="#0d1f45" stroke="#2b5aa6"/>';
+ $('city').innerHTML=h;
+ const pts=[[160,260],[300,520],[820,240],[980,460],[1250,300],[1420,520],[760,620],[420,200],[120,600]];let n='';
+ pts.forEach(p=>{n+=`<line x1="${p[0]}" y1="${p[1]}" x2="560" y2="380"/>`});
+ pts.forEach(p=>{n+=`<circle cx="${p[0]}" cy="${p[1]}" r="7" fill="#7cd3ff" stroke="none"/>`});
+ $('net').innerHTML=n}
+
+const pans=[
+ ['fire',null,'أنظمة الوقاية والإنذار من الحريق','Fire protection & alarm','شبكات الإطفاء والرش الآلي، وأنظمة الإنذار، ومضخات الحريق، والإخماد والطفايات، وأبواب ومخارج الطوارئ، ومخططات السلامة.','Sprinkler networks, fire alarm, fire pumps, suppression and extinguishers, fire doors and exits, and safety drawings.',[['الرش الآلي','Sprinklers'],['الإنذار','Fire alarm'],['المضخات','Pumps'],['الإخماد','Suppression'],['الصيانة','Maintenance']]],
+ ['cam','cctv.jpg','كاميرات المراقبة','Security cameras','كاميرات عالية الدقة مع رؤية ليلية وتحليلات ذكية وتخزين آمن ومشاهدة مباشرة من الجوال.','High-definition cameras with night vision, smart analytics, secure storage and live mobile view.',[['عالية الدقة','HD'],['رؤية ليلية','Night vision'],['تحليلات ذكية','Analytics'],['وصول عن بعد','Remote access']]],
+ ['net','network.jpg','الشبكات والاتصالات','Networking','شبكات سلكية ولاسلكية عالية الأداء، وغرف خوادم، وتمديدات منظمة، وأمن ومراقبة للشبكة.','High-performance wired and wireless networks, server rooms, structured cabling, security and monitoring.',[['Wi-Fi','Wi-Fi'],['غرف الخوادم','Server rooms'],['التمديدات المنظمة','Structured cabling'],['أمن الشبكات','Security']]],
+ ['key','a-gates2.jpg','التحكم بالدخول والإنتركم','Access control & intercom','أجهزة البصمة والبطاقة، وبوابات دخول الأفراد، والإنتركم الصوتي والمرئي، والأقفال والحساسات.','Fingerprint and card readers, pedestrian gates, audio and video intercom, locks and sensors.',[['البصمة والبطاقة','Fingerprint & card'],['بوابات الأفراد','Pedestrian gates'],['الإنتركم','Intercom']]],
+ ['bell','sound.jpg','أنظمة الصوت','Sound systems','أنظمة صوت احترافية للمساجد والقاعات والمكاتب والمطاعم والفعاليات، بصوت نقي وتحكم مرن.','Professional sound for mosques, halls, offices, restaurants and events, with clear audio and flexible control.',[['المساجد','Mosques'],['القاعات','Halls'],['الفعاليات','Events']]],
+ ['home','smart.jpg','المنازل والمباني الذكية','Smart homes & buildings','تحكم بالإضاءة والتكييف والستائر والأمن والأجهزة من تطبيق واحد، مع إدارة ذكية للطاقة.','Lighting, AC, curtains, security and appliances from one app, with smart energy management.',[['المنزل الذكي','Smart home'],['الإضاءة الذكية','Smart lighting'],['إدارة الطاقة','Energy']]]
+];
+const fireArt=`<svg viewBox="0 0 400 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><radialGradient id="pf" cx=".6" cy=".3" r=".8"><stop offset="0" stop-color="#E2382F" stop-opacity=".7"/><stop offset="1" stop-color="#0E2147"/></radialGradient></defs><rect width="400" height="600" fill="url(#pf)"/><rect x="-10" y="90" width="420" height="18" rx="8" fill="#E2382F"/><rect x="250" y="90" width="18" height="520" fill="#c62b23"/><g fill="#ffb3ac"><path d="M96 108h8v14h10l-4 8h-20l-4-8h10z"/><path d="M186 108h8v14h10l-4 8h-20l-4-8h10z"/></g><g stroke="#9fd4f1" stroke-width="3" stroke-linecap="round" opacity=".7" stroke-dasharray="2 14"><path d="M190 132l-40 90M190 132v100M190 132l40 90"/></g><g transform="translate(259 300)"><circle r="44" fill="#c62b23"/><circle r="34" fill="#1a0b12"/><path d="M0 0L20-18" stroke="#fff" stroke-width="4" stroke-linecap="round"/><circle r="5" fill="#fff"/></g></svg>`;
+$('pan').innerHTML=pans.map((p,i)=>`<div class="pn${i?'':' on'}${p[0]==='fire'?' fire':''}" tabindex="0" role="button" aria-expanded="${!i}">${p[1]?`<img src="img/${p[1]}" alt="" loading="lazy">`:fireArt}<span class="num">0${i+1}</span><span class="v">${T(p[2],p[3])}</span><div class="bd"><small>${T(p[3],p[2])}</small><h3>${T(p[2],p[3])}</h3><p>${T(p[4],p[5])}</p><ul>${p[6].map(x=>`<li>${T(x[0],x[1])}</li>`).join('')}</ul></div></div>`).join('');
+const pnEls=[...document.querySelectorAll('.pn')];
+const openPn=el=>pnEls.forEach(p=>{const o=p===el;p.classList.toggle('on',o);p.setAttribute('aria-expanded',o)});
+pnEls.forEach(p=>{p.addEventListener('mouseenter',()=>{if(matchMedia('(hover:hover) and (min-width:861px)').matches)openPn(p)});p.addEventListener('click',()=>openPn(p));p.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openPn(p)}})});
+
+$('fl').innerHTML=[
+ ['pipe','شبكات الإطفاء والرش الآلي','Fire Fighting & Sprinkler Networks','المواسير والمحابس والرشاشات وصناديق الحريق ووصلات الدفاع المدني، وفق المواصفات المعتمدة.','Pipes, valves, sprinklers, hose cabinets and Civil Defense connections, to approved specifications.'],
+ ['bell','أنظمة إنذار الحريق','Fire Alarm Systems','لوحات الإنذار وكواشف الدخان والحرارة وكواسر الزجاج والأجراس والسارينات.','Alarm panels, smoke and heat detectors, break-glass units, bells and sirens.'],
+ ['pump','مضخات الحريق','Fire Pumps','مجموعات المضخات الكهربائية والديزل والجوكي مع لوحات التحكم وجميع الملحقات.','Electric, diesel and jockey pump sets with controllers and accessories.'],
+ ['ext','أنظمة الإخماد والطفايات','Suppression & Extinguishers','أنظمة الإخماد بثاني أكسيد الكربون لغرف المولدات والمضخات، والطفايات بأنواعها.','CO2 suppression for generator and pump rooms, and extinguishers of all types.'],
+ ['door','أبواب ومخارج الطوارئ','Fire Doors & Emergency Exits','أبواب مقاومة للحريق، وإنارة الطوارئ، وعلامات المخارج المضيئة.','Fire-rated doors, emergency lighting and illuminated exit signs.'],
+ ['plan','مخططات السلامة','Fire Safety Drawings','إعداد مخططات السلامة واعتمادها من مكتب استشاري معتمد.','Fire safety drawings prepared and approved through an accredited consultant.']
+].map(f=>`<div>${svg(f[0])}<h3>${T(f[1],f[2])}</h3><small class="a">${f[2]}</small><p>${T(f[3],f[4])}</p></div>`).join('');
+
+$('steps').insertAdjacentHTML('beforeend',[['eye','معاينة الموقع','Site survey'],['pen','التصميم وعرض السعر','Design & quotation'],['truck','التوريد والتركيب','Supply & installation'],['gauge','الاختبار والتشغيل','Testing & commissioning'],['flag','التسليم للدفاع المدني','Civil Defense handover']].map(s=>`<div class="st"><div class="c">${svg(s[0])}</div><div><b>${T(s[1],s[2])}</b><small class="a">${s[2]}</small></div></div>`).join(''));
+
+const sectors=[['المقاولات العامة','General contracting'],['الجهات الحكومية','Government'],['الصناعة والمستودعات','Industry & warehousing'],['الضيافة والفنادق','Hospitality & hotels'],['الرعاية الصحية','Healthcare'],['التعليم','Education'],['التجزئة والمراكز التجارية','Retail & malls'],['المساجد والمرافق الدينية','Mosques'],['المكاتب والشركات','Offices & corporate']];
+const mqRow=sectors.map(s=>`<span>${T(s[0],s[1])}</span>`).join('');$('mq').innerHTML=mqRow+mqRow;
+
+$('whyg').innerHTML=[['حلول متكاملة','Integrated solutions','جميع الأنظمة من جهة واحدة مسؤولة عن المشروع.','Every system from one accountable party.'],['خبرة هندسية','Engineering expertise','فريق متخصص وذو خبرة في السوق السعودي.','A specialized team experienced in the Saudi market.'],['معايير عالمية','Global standards','أحدث التقنيات ومنتجات أصلية معتمدة.','Current technology and genuine, approved products.'],['جودة التنفيذ','Quality execution','اهتمام بالتفاصيل في كل مرحلة من العمل.','Attention to detail at every stage.'],['شراكة طويلة الأمد','Long-term partnership','دعم فني وصيانة بعد التسليم مبنية على الثقة.','Support and maintenance after handover, built on trust.']].map((w,i)=>`<div class="rv d${i%4}"><i>0${i+1}</i><b>${T(w[0],w[1])}</b><span>${T(w[2],w[3])}</span></div>`).join('');
+
+$('gal').innerHTML=[['w-monitor','شاشات المراقبة','Monitoring wall'],['w-cam1','كاميرات مراقبة خارجية','Outdoor CCTV'],['w-cisco','أجهزة شبكات Cisco','Cisco network devices'],['a-gates1','بوابات دخول الأفراد','Pedestrian gates'],['w-poe','محوّل شبكة PoE','PoE switch'],['w-rackorg','تنظيم خزائن الشبكات','Rack organization'],['w-server','خزانة خوادم الشبكة','Server rack'],['a-finger','جهاز بصمة وبطاقة','Fingerprint reader'],['w-cable','تنظيم الكابلات','Cable management'],['w-cam2','كاميرات خارجية للمواقع','Site cameras']].map(g=>`<figure tabindex="0"><img src="img/${g[0]}.jpg" alt="" loading="lazy"><figcaption>${T(g[1],g[2])}</figcaption></figure>`).join('');
+
+const svc=[['الخدمة المطلوبة: أنظمة الحريق','Service: Fire protection'],['الخدمة المطلوبة: عقد صيانة أنظمة الحريق','Service: Fire maintenance contract'],['الخدمة المطلوبة: كاميرات المراقبة','Service: CCTV'],['الخدمة المطلوبة: الشبكات والتمديدات','Service: Networking & cabling'],['الخدمة المطلوبة: التحكم بالدخول','Service: Access control'],['الخدمة المطلوبة: أنظمة الصوت','Service: Sound systems'],['الخدمة المطلوبة: المنزل الذكي','Service: Smart home'],['الخدمة المطلوبة: باقة متكاملة','Service: Integrated package']];
+const sel=$('f-svc');
+const ph={ar:['الاسم','الجوال','تفاصيل المشروع'],en:['Name','Mobile','Project details']};
+const setLang=l=>{root.lang=l;root.dir=l==='en'?'ltr':'rtl';document.title=l==='en'?'Seil Data Trading':'سيل البيانات التجارية';
+ const v=sel.selectedIndex;sel.innerHTML=svc.map(s=>`<option>${l==='en'?s[1]:s[0]}</option>`).join('');sel.selectedIndex=v<0?0:v;
+ ['f-name','f-phone','f-msg'].forEach((id,i)=>{$(id).placeholder=ph[l][i]});
+ try{localStorage.setItem('seil-lang',l)}catch(e){}};
+let saved='ar';try{saved=localStorage.getItem('seil-lang')||'ar'}catch(e){}
+setLang(saved);
+$('lang').addEventListener('click',()=>setLang(root.lang==='ar'?'en':'ar'));
+
+const top=$('top'),menu=$('menu'),bg=$('burger'),prog=$('prog');
+const onScroll=()=>{top.classList.toggle('s',scrollY>60);const h=document.body.scrollHeight-innerHeight;prog.style.width=(h>0?scrollY/h*100:0)+'%'};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+bg.addEventListener('click',()=>{const o=menu.classList.toggle('open');bg.setAttribute('aria-expanded',o)});
+menu.addEventListener('click',e=>{if(e.target.closest('a')){menu.classList.remove('open');bg.setAttribute('aria-expanded','false')}});
+const links=[...menu.querySelectorAll('a')];
+const spy=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting)links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+en.target.id))}),{rootMargin:'-45% 0px -50% 0px'});
+['home','about','solutions','projects','process','contact'].forEach(id=>spy.observe($(id)));
+
+const hero=$('home'),slides=[...hero.querySelectorAll('.sl')],dots=[...$('dots').children];let cur=0,timer;
+const restart=()=>{clearInterval(timer);if(!matchMedia('(prefers-reduced-motion: reduce)').matches)timer=setInterval(()=>{if(!hero.classList.contains('pause'))go(cur+1)},7000)};
+const go=i=>{cur=(i+slides.length)%slides.length;slides.forEach((s,k)=>s.classList.toggle('on',k===cur));dots.forEach((d,k)=>{d.classList.remove('on');void d.offsetWidth;d.classList.toggle('on',k===cur)});restart()};
+dots.forEach((d,k)=>d.addEventListener('click',()=>go(k)));
+$('hn').addEventListener('click',()=>go(cur+1));$('hp').addEventListener('click',()=>go(cur-1));
+hero.addEventListener('mouseenter',()=>hero.classList.add('pause'));hero.addEventListener('mouseleave',()=>hero.classList.remove('pause'));
+let tx=0;hero.addEventListener('touchstart',e=>{tx=e.touches[0].clientX},{passive:true});
+hero.addEventListener('touchend',e=>{const d=e.changedTouches[0].clientX-tx;if(Math.abs(d)>50)go(cur+((d<0)===(root.dir==='ltr')?1:-1))});
+restart();
+
+const tr=$('track');const cw=()=>tr.querySelector('.card').offsetWidth+22;
+const stepTr=d=>tr.scrollBy({left:(root.dir==='rtl'?-d:d)*cw(),behavior:'smooth'});
+$('pn').addEventListener('click',()=>stepTr(1));$('pp').addEventListener('click',()=>stepTr(-1));
+tr.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();tr.scrollBy({left:(e.key==='ArrowRight'?1:-1)*cw(),behavior:'smooth'})}});
+
+const count=el=>{const n=+el.dataset.n;let t0=null;const f=t=>{t0=t0||t;const p=Math.min(1,(t-t0)/1600);el.textContent=Math.round(n*(1-(1-p)**3));if(p<1)requestAnimationFrame(f)};requestAnimationFrame(f)};
+const rvo=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add('in');en.target.querySelectorAll('[data-n]').forEach(count);rvo.unobserve(en.target)}}),{rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.rv').forEach(el=>rvo.observe(el));
+
+const esc=s=>s.replace(/[<>&"']/g,c=>({'<':'&lt;','>':'&gt;','&':'&amp;','"':'&quot;',"'":'&#39;'}[c]));
+$('qf').addEventListener('submit',e=>{e.preventDefault();
+ const n=$('f-name').value.trim(),p=$('f-phone').value.trim(),m=$('f-msg').value.trim(),s=sel.value,en=root.lang==='en';
+ const txt=en?`Quote request\nName: ${n}\nMobile: ${p}\n${s}\nDetails: ${m}`:`طلب عرض سعر\nالاسم: ${n}\nالجوال: ${p}\n${s}\nالتفاصيل: ${m}`;
+ const url='https://wa.me/966502775456?text='+encodeURIComponent(txt);const box=$('sent');
+ box.innerHTML=en?`Your request is ready. <a href="${esc(url)}" target="_blank" rel="noopener">Open WhatsApp to send it</a>, or call 050 277 5456.`:`طلبك جاهز. <a href="${esc(url)}" target="_blank" rel="noopener">افتح واتساب لإرساله</a>، أو اتصل على <span class="ltr">050 277 5456</span>.`;
+ box.style.display='block'});
+}
+</script>
+</body>
+</html>
